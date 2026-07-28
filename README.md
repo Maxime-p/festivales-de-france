@@ -1,43 +1,26 @@
-# Astro Starter Kit: Minimal
+# Festivals de France
+
+Un guide pour découvrir les festivals en France par thème, lieu et période.
+
+## Démarrer
 
 ```sh
-pnpm create astro@latest -- --template minimal
+pnpm install
+pnpm dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Le site est construit avec Astro. Consulte `AGENTS.md` et le dossier `docs/` avant toute évolution produit ou éditoriale.
 
-## 🚀 Project Structure
+## Documentation produit
 
-Inside of your Astro project, you'll see the following folders and files:
+- [Vision et périmètre](docs/produit.md)
+- [Modèle de contenu](docs/contenu.md)
+- [Référencement naturel](docs/seo.md)
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+## Commandes
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+| Commande | Action |
+| --- | --- |
+| `pnpm dev` | Lance le serveur local |
+| `pnpm build` | Génère le site de production |
+| `pnpm preview` | Prévisualise la version de production |
